@@ -184,6 +184,7 @@ Sites where the system under test is an AI feature: LLM apps, agents, RAG, promp
 - [Restful E-Commerce](https://github.com/mfaisalkhatri/restful-ecommerce) - A free to use E-Commerce Web APIs for practising API testing.
 - [dcrypt.run](https://dcrypt.run) - Chaos-engineering API challenge: reassemble a hidden narrative one fragment at a time from an API that lies to you. Around 55% of responses misbehave across 12 fault types (malformed JSON, bogus status codes, silent quota drains, reversed words), teaching clients to distrust status codes, content types, and response shapes. Self-hostable with a live scoreboard for events. [GitHub](https://github.com/webmull/dcrypt.run).
 - [SWAPI](https://swapi.dev/) - Well-documented read-only REST API for Star Wars data (people, films, planets, starships). Good target for building your first API test suite or Postman collection without auth in the way.
+- [API Integration Checkpoints](https://jacobiusmakes.github.io/parlayapi-notebooks/integration-checkpoints/) - Test how an API client handles missing stream events, duplicate messages and ambiguous timeouts across 25 fixture-based exercises in the browser or an offline Node.js runner.
 
 ## Contribute
 
