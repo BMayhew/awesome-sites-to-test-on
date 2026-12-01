@@ -86,6 +86,7 @@ Worthy sites for security testing
 - [Capture the Bugs](https://exploratory-testing-academy.github.io/capture-the-bugs/) - Exploratory testing exercise from the Exploratory Testing Academy: explore a target app, describe each bug you spot in the report panel, use hints when stuck, then submit for scoring by an in-browser AI model that matches your findings against the known bug list. Sessions are anonymous.
 - [BughuntLab](https://www.bughuntlab.com/) - Manual QA practice that grades itself: 24 timed challenges across four sandbox products (storefront, bank, crypto wallet, trading desk), each with five seeded faults. Write the structured report you would file at work, scored against a hidden answer key with 70% to pass and false positives costing points. Instrumented sandboxes log which faults you actually triggered.
 - [AITG Demo Shop](https://demo.aitestingguide.com/) - A practice shop with login, search, cart, coupons and checkout validation, plus switches that slow the page, add flakiness or rename buttons to test your locators.
+- [Checkout Bug Report Lab](https://pagesnag.com/bug-report/) - Reproduce a stale shipping total in a fictional checkout, write a bug report, and compare the evidence with a worked ticket.
 
 
 
