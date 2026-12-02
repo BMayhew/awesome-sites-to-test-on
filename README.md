@@ -19,9 +19,9 @@
 
 ## Newsletter
 
-[![AI in QA — Practical AI for QA Engineers](assets/ai-in-qa-banner.png)](https://aiinqa.com/#/portal/signup)
+[![AI in QA — Practical AI for Software Quality](assets/ai-in-qa-banner.png)](https://aiinqa.com/#/portal/signup)
 
-[AI in QA](https://aiinqa.com/) is Butch Mayhew's weekly newsletter on how AI, LLMs, and agents are changing QA and software testing. Practical AI for QA Engineers. A weekly newsletter for QA engineers and developers on using AI in testing: agentic workflows, CLI and MCP tools, and practitioner takes on what actually works.
+[AI in QA](https://aiinqa.com/) is Butch Mayhew's weekly newsletter on how AI, LLMs, and agents are changing QA and software testing. Practical AI for Software Quality. A weekly newsletter for QA engineers and developers on using AI in testing: agentic workflows, CLI and MCP tools, and practitioner takes on what actually works.
 
 [Subscribe to AI in QA](https://aiinqa.com/#/portal/signup)
 
