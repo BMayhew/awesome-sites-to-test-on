@@ -7,7 +7,7 @@
 > A curated list of sites to practice testing on
 
 - [Awesome Sites To Test On](#awesome-sites-to-test-on)
-  - [Sponsored By](#sponsored-by)
+  - [Newsletter](#newsletter)
   - [Security Testing](#security-testing)
   - [Mobile Testing](#mobile-testing)
   - [Web Testing](#web-testing)
@@ -17,11 +17,13 @@
   - [API Testing](#api-testing)
   - [Contribute](#contribute)
 
-## Sponsored By
+## Newsletter
 
-[![Howdy QA logo](howdy-logo.png)](https://howdyqa.com/)
+[![AI in QA — Practical AI for Software Quality](assets/ai-in-qa-banner.png)](https://aiinqa.com/#/portal/signup)
 
-This project is sponsored by [Howdy QA](https://howdyqa.com/), a Playwright-focused test automation consultancy that helps teams ship reliable software faster.
+[AI in QA](https://aiinqa.com/) is Butch Mayhew's weekly newsletter for QA engineers and developers on using AI in testing: agentic workflows, CLI and MCP tools, and practitioner takes on what actually works.
+
+[Subscribe to AI in QA](https://aiinqa.com/#/portal/signup)
 
 ## Security Testing
 
