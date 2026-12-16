@@ -112,6 +112,7 @@ Worthy sites for security testing
   - [Twitter Thread with different options](https://twitter.com/TheWebTester/status/1593906285300400128)
 - [Expand testing](https://practice.expandtesting.com/) - Automation Practice Web App for UI and API Testing
 - [TestKru](https://testkru.com/) - Practice playground for UI automation (forms, tables, frames, alerts, dynamic elements, drag and drop) plus a deterministic REST API with [Swagger docs](https://testkru.com/api/docs).
+  - [Run scripts against TestKru online](https://tools.codekru.com/selenium-compiler/java) - Free browser-based runner for Selenium (Java, Python) and Playwright (TypeScript, JavaScript, Java, Python) that drives real Chrome against TestKru, so you can practice locators and waits without installing a JDK, drivers or Node. No sign-up.
 - [Basic Calculator](https://testsheepnz.github.io/BasicCalculator.html) - Calculator that you can easily interact with to exercise test coverage, as there are 9 'builds' that have different bugs? Can your automated tests find them all?
 - [Sauce Demo](https://www.saucedemo.com/) - Online shopping site with pre-configured logins that change system behavior.
 - [UI Test Automation Playground](http://www.uitestingplayground.com/) - Different automation pitfalls appearing in modern web applications are available to interact with.
