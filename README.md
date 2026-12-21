@@ -88,6 +88,7 @@ Worthy sites for security testing
 - [Capture the Bugs](https://exploratory-testing-academy.github.io/capture-the-bugs/) - Exploratory testing exercise from the Exploratory Testing Academy: explore a target app, describe each bug you spot in the report panel, use hints when stuck, then submit for scoring by an in-browser AI model that matches your findings against the known bug list. Sessions are anonymous.
 - [BughuntLab](https://www.bughuntlab.com/) - Manual QA practice that grades itself: 24 timed challenges across four sandbox products (storefront, bank, crypto wallet, trading desk), each with five seeded faults. Write the structured report you would file at work, scored against a hidden answer key with 70% to pass and false positives costing points. Instrumented sandboxes log which faults you actually triggered.
 - [AITG Demo Shop](https://demo.aitestingguide.com/) - A practice shop with login, search, cart, coupons and checkout validation, plus switches that slow the page, add flakiness or rename buttons to test your locators.
+- [BugBusters Lab](https://bugbusters.ro/en/lab) - 10 free practice apps (shop, bank, insurance, healthcare and more) with 200+ planted bugs and visible business rules. No account needed.
 
 
 
@@ -187,6 +188,7 @@ Sites where the system under test is an AI feature: LLM apps, agents, RAG, promp
 - [Restful E-Commerce](https://github.com/mfaisalkhatri/restful-ecommerce) - A free to use E-Commerce Web APIs for practising API testing.
 - [dcrypt.run](https://dcrypt.run) - Chaos-engineering API challenge: reassemble a hidden narrative one fragment at a time from an API that lies to you. Around 55% of responses misbehave across 12 fault types (malformed JSON, bogus status codes, silent quota drains, reversed words), teaching clients to distrust status codes, content types, and response shapes. Self-hostable with a live scoreboard for events. [GitHub](https://github.com/webmull/dcrypt.run).
 - [SWAPI](https://swapi.dev/) - Well-documented read-only REST API for Star Wars data (people, films, planets, starships). Good target for building your first API test suite or Postman collection without auth in the way.
+- [BugBusters Lab API](https://bugbusters.ro/en/lab/api) - Free practice REST API with token auth, bookings CRUD and deliberate bugs. No account needed.
 
 ## Contribute
 
